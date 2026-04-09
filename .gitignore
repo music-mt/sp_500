@@ -33,3 +33,5 @@ Thumbs.db
 
 # Claude
 .claude/
+CLAUDE.md
+thesis_output.py
