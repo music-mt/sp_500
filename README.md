@@ -25,7 +25,7 @@ based on the INTERCLASS-nB method (Fernandez et al., 2020).
 | Credibility Adj. | +1.44 | +0.023 | +30.5% | -9.2% | 57.1% |
 | **Ensemble** | **+1.86** | **+0.085** | **+28.8%** | **-4.8%** | **60.2%** |
 
-*501 stocks, 280 out-of-sample trading days (2025-03 ~ 2026-04)*
+*501 stocks, 280 out-of-sample trading days. Data sourced from yfinance (public API). Results are from a single backtest run and have not been independently verified. Reproduce via `python run_real.py`.*
 
 ### Robustness
 
@@ -33,16 +33,19 @@ based on the INTERCLASS-nB method (Fernandez et al., 2020).
 - Bootstrap Sharpe 95% CI: **[0.48, 3.73]** (significantly > 0)
 - Sign test: p=0.017**, t-test: p=0.014**
 
+> **Note on methodology**: This is a paper-inspired implementation, not a verbatim reconstruction of the original INTERCLASS-nB mathematics. The original paper provides parameter ranges (e.g. lambda in [0.51, 0.66]); this implementation uses interval midpoints as defaults. See `config.py` for all parameter values and their mappings to the original study.
+
 ## Quick Start
 
 ```bash
 # Clone
-git clone https://github.com/YOUR_USERNAME/sp_500.git
+git clone https://github.com/music-mt/sp_500.git
 cd sp_500
 
 # Setup
 python -m venv .venv
-.venv\Scripts\activate        # Windows
+.venv\\Scripts\\activate        # Windows (PowerShell)
+# source .venv/bin/activate   # Linux / macOS
 pip install -r requirements.txt
 
 # Download S&P 500 data (first time, ~5 min)

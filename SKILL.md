@@ -28,6 +28,8 @@ to 500+ constituent stocks.
 - Bootstrap Sharpe 95% CI: [0.48, 3.73] (significantly > 0)
 - Sign test p=0.017, t-test p=0.014
 
+*Results from a single backtest run on yfinance public data. Reproduce via `python run_real.py`. This is a paper-inspired implementation using interval midpoints as defaults, not a verbatim reconstruction of original INTERCLASS-nB.*
+
 ## Quick Start
 
 ```bash
